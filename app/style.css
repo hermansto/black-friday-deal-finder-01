@@ -144,6 +144,16 @@ main { max-width: 1180px; margin: 0 auto; padding: 0 16px 32px; }
 footer { max-width: 1180px; margin: 0 auto; padding: 8px 16px 40px; color: var(--muted); font-size: 14px; }
 footer p { max-width: 860px; }
 
+/* Cover view (#/cover): three whole cards in one row, each with its own
+   verdict, product and category art. The taller tile and the fixed name
+   height keep the price rows aligned and the checked line inside the shot. */
+.cover h1 { font-size: 30px; line-height: 1.2; margin: 22px 0 8px; }
+.cover-sub { max-width: 860px; margin: 0 0 16px; }
+.cover-grid { grid-template-columns: repeat(3, 1fr); }
+.cover-grid .tile { height: 150px; }
+.cover-grid .card-name { min-height: 66px; }
+.cover-note { margin: 18px 0 0; font-size: 14px; color: var(--muted); max-width: 860px; }
+
 /* Phone */
 @media (max-width: 640px) {
   .intro h1 { font-size: 24px; }
@@ -153,4 +163,6 @@ footer p { max-width: 860px; }
   .card-actions { flex-wrap: wrap; }
   .toolbar label { flex: 1 1 46%; }
   .search-box { flex-basis: 100%; }
+  .cover-grid { grid-template-columns: 1fr; }
+  .cover-grid .card-name { min-height: 0; }
 }
