@@ -8,6 +8,7 @@ A static site listing **36 real Black Friday / Cyber Monday deals** — 23 produ
 
 ## What it does
 
+- **Cover view** (`#/cover`) — one TRUE LOW, one SOLID DEAL and one ROUTINE SALE side by side (TCL 65″ TV, LEGO Red Panda, Switch 2 bundle), three different products in three different categories, so the verdicts can be compared at a glance.
 - **Search that works** — type a product, brand or store name and the grid narrows live.
 - **Filters that work** — category, store and minimum discount, all reflected in the URL hash so any view is a link.
 - **Result counter** — "Showing X of 36 deals" updates with every filter.
